@@ -1,7 +1,8 @@
 body {
     font-family: Arial;
+    background-color: lightgray;
 }
 
 h1 {
-    color: blue;
+    color: green;
 }
